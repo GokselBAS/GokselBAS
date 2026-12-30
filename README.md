@@ -16,11 +16,11 @@ Web, masaüstü, mobil ve IoT alanlarında projeler geliştirerek kendimi ilerle
 
 ## Öne çıkan proje
 
-### [PulseBoard](https://github.com/GokselBAS/PulseBoard)
+### [PulseBoard](https://github.com/GokselBAS/windows-performance-tools)
 
 Windows için canlı CPU, RAM ve disk göstergeleri sunan sistem performansı izleme aracı. C# ve WPF ile geliştirildi.
 
-[Kaynak kod ve kılavuz](https://github.com/GokselBAS/PulseBoard) · [Windows derlemeleri](https://github.com/GokselBAS/PulseBoard/actions/workflows/windows-build.yml) · [Geri bildirim](https://github.com/GokselBAS/PulseBoard/issues)
+[Kaynak kod ve kılavuz](https://github.com/GokselBAS/windows-performance-tools) · [Windows derlemeleri](https://github.com/GokselBAS/windows-performance-tools/actions/workflows/windows-build.yml) · [Geri bildirim](https://github.com/GokselBAS/windows-performance-tools/issues)
 
 ## Projelerim
 
@@ -29,10 +29,11 @@ Windows için canlı CPU, RAM ve disk göstergeleri sunan sistem performansı iz
 
 ## Kullanıcılar için
 
-Her projenin README dosyasında sistem gereksinimlerini, kurulum adımlarını ve kullanım uyarılarını bulabilirsiniz. PulseBoard’un temizleme ve uygulama kapatma işlemleri için [kullanıcı uyarılarını](https://github.com/GokselBAS/PulseBoard#kullan%C4%B1c%C4%B1-uyar%C4%B1lar%C4%B1) okuyun. Rapor veya ekran görüntüsü paylaşırken kişisel bilgileri kontrol edin.
+Her projenin README dosyasında sistem gereksinimlerini, kurulum adımlarını ve kullanım uyarılarını bulabilirsiniz. PulseBoard’un temizleme ve uygulama kapatma işlemleri için [kullanıcı uyarılarını](https://github.com/GokselBAS/windows-performance-tools#kullan%C4%B1c%C4%B1-uyar%C4%B1lar%C4%B1) okuyun. Rapor veya ekran görüntüsü paylaşırken kişisel bilgileri kontrol edin.
 
 ## İletişim
 
 Önerilerinizi ve hata bildirimlerinizi ilgili deponun **Issues** bölümünde paylaşabilirsiniz.
 
 <!-- Yeni projeler eklendiğinde PROJECT-INDEX.md ve öne çıkan proje bölümü güncellenebilir. -->
+
