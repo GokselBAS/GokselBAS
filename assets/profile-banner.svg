@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Göksel BAŞ | Web, masaüstü, mobil ve IoT geliştirme">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#263b56"/></linearGradient><linearGradient id="a"><stop stop-color="#67dfcc"/><stop offset="1" stop-color="#9daaff"/></linearGradient></defs>
+<rect width="1000" height="260" rx="22" fill="url(#bg)"/>
+<g fill="none" stroke="url(#a)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="693" y="38" width="143" height="92" rx="8"/><path d="M693 58h143 M706 48h2 M716 48h2 M733 78l-12 10 12 10 M796 78l12 10-12 10 M772 73l-15 31"/>
+<rect x="850" y="102" width="55" height="105" rx="10"/><path d="M866 113h23 M873 195h9"/>
+<rect x="636" y="155" width="100" height="60" rx="8"/><path d="M646 155v-10 M660 155v-10 M674 155v-10 M688 155v-10 M702 155v-10 M716 155v-10 M646 215v10 M660 215v10 M674 215v10 M688 215v10 M702 215v10 M716 215v10"/><rect x="662" y="170" width="48" height="30" rx="4"/>
+<path d="M745 160h53v24h38 M620 101h38v25h26" opacity=".6"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="42" y="49" font-size="15" fill="#67dfcc" letter-spacing="3">GELİŞTİRME PORTFÖYÜ</text><text x="40" y="111" font-size="49" font-weight="700" fill="#f0f5ff">Göksel BAŞ</text><text x="42" y="151" font-size="22" fill="#bdcce1">Web · Masaüstü · Mobil · IoT</text><text x="42" y="207" font-size="16" fill="#67dfcc">PHP  /  JavaScript  /  Python  /  MySQL  /  C#  /  ESP32</text></g>
+</svg>
